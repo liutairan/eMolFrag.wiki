@@ -11,6 +11,11 @@
 2. `conda install -c rdkit rdkit=2015.09.2`
 
 # eMolFrag
+1. tar -zxf eMolFrag-xxx.tar.gz
+2. cd eMolFrag-xxx
+3. python ConfigurePath.py
+4. /.../eMolFrag-xxx/
+5. /.../pkcombu
 
 # Openbabel
 
