@@ -1,3 +1,5 @@
+Choose a directory for all the packages or apps, for example: `~/apps/`
+
 # Anaconda
 1. Download [Anaconda](https://www.continuum.io/downloads)
 2. Use `bash Anaconda-xxx.sh` command to install Anaconda as given on [Anaconda](https://www.continuum.io/downloads) page.
@@ -7,7 +9,7 @@
 2. Install pkcombu following the instruction: [pkcombu](http://strcomp.protein.osaka-u.ac.jp/kcombu/doc/README_pkcombu.html)
 
 # RDKit
-1. `conda install python=3.5.2`
+1. `conda install python=3.5.2` (Downgrade python if python version is 3.6 or higher)
 2. `conda install -c rdkit rdkit=2015.09.2`
 
 # eMolFrag
@@ -18,6 +20,13 @@
 5. /.../pkcombu
 
 # Openbabel
+1. Download [Openbabel](https://sourceforge.net/projects/openbabel/)
+2. `tar -zxf openbabel-2.3.1.tar.gz` # For example: `*.tar.gz` in `~/Download/`
+3. `cd ~/apps/`
+4. `mkdir openbabel-2.3.1`
+5. `cd ~/Download/openbabel-2.3.1/`
+6. `cmake ../openbabel-2.3.1 -DCMAKE_INSTALL_PREFIX=~/apps/openbabel-2.3.1/`
+7. `make && make install`
 
 # gsl
 
