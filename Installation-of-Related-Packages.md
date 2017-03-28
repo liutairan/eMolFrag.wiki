@@ -29,5 +29,12 @@ Choose a directory for all the packages or apps, for example: `~/apps/`
 7. `make && make install`
 
 # gsl
+1. Install from source file or use yum on Red Hat system or use apt-get on Ubuntu system.
 
 # eSynth
+1. Download 
+2. `tar -zxf esynth-brick.tar.gz`
+3. `cp -r Graph-Based-Molecular-Synthesis ~/apps/esynth`
+4. `cd ~/apps/esynth`
+5. `vim Makefile` and edit the paths for openbabel and gsl.
+5. `make`
