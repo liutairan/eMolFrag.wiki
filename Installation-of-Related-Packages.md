@@ -33,9 +33,9 @@ Choose a directory for all the packages or apps, for example: `~/apps/`
 1. Install from source file or use yum on Red Hat system or use apt-get on Ubuntu system.
 
 # eSynth
-1. Download 
-2. `tar -zxf esynth-brick.tar.gz`
-3. `cp -r Graph-Based-Molecular-Synthesis ~/apps/esynth`
+1. Download [eSynth](http://brylinski.cct.lsu.edu/content/molecular-synthesis).
+2. `tar -zxf esynth-1.1.gz`
+3. `cp -r esynth-1.1 ~/apps/esynth`
 4. `cd ~/apps/esynth`
-5. `vim Makefile` and edit the paths for openbabel and gsl.
+5. `vim Makefile` and edit the paths for openbabel and gsl. Paths may need to be changed: OB_INC, OB_LIB, GSL_LIB, GSL_INC.
 5. `make`
