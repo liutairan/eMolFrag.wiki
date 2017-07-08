@@ -28,6 +28,8 @@ Choose a directory for all the packages or apps, for example: `~/apps/`
 5. `cd ~/Download/openbabel-2.3.1/`
 6. `cmake ../openbabel-2.3.1 -DCMAKE_INSTALL_PREFIX=~/apps/openbabel-2.3.1/`
 7. `make && make install`
+(Optional) If you meet some errors when running babel like: `.../lib/libstdc++.so.6: version `GLIBCXX_3.4.21' not found (required by babel)`, `conda install libgcc` might be able to solve the problem.
+`
 
 # gsl
 1. Install from source file or use yum on Red Hat system or use apt-get on Ubuntu system.
