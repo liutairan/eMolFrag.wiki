@@ -1,9 +1,9 @@
 Choose a directory for all the packages or apps, for example: `~/apps/`
 
 # Anaconda
-1. Download [Anaconda](https://www.continuum.io/downloads)
+1. Download [Anaconda](https://www.anaconda.com/distribution/#download-section)
 2. Use `bash Anaconda-xxx.sh` command to install Anaconda as given on [Anaconda](https://www.continuum.io/downloads) page.
-3. In the process of installing Anaconda, change installation path to `~/apps/anaconda/`
+3. In the process of installing Anaconda, change the installation path to `~/apps/anaconda/`
 
 # Kcombu
 1. Download [kcombu](http://strcomp.protein.osaka-u.ac.jp/kcombu/download_src.html)
@@ -36,7 +36,7 @@ Choose a directory for all the packages or apps, for example: `~/apps/`
 1. Install from source file or use yum on Red Hat system or use apt-get on Ubuntu system.
 
 # eSynth
-1. Download [eSynth](http://brylinski.cct.lsu.edu/content/molecular-synthesis).
+1. Download [eSynth](https://github.com/wcatykid/Graph-Based-Molecular-Synthesis).
 2. `tar -zxf esynth-1.1.gz`
 3. `cp -r esynth-1.1 ~/apps/esynth`
 4. `cd ~/apps/esynth`
