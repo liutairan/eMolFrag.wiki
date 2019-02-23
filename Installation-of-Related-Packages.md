@@ -36,7 +36,7 @@ Choose a directory for all the packages or apps, for example: `~/apps/`
 1. Install from source file or use yum on Red Hat system or use apt-get on Ubuntu system.
 
 # eSynth
-1. Download [eSynth](https://github.com/wcatykid/Graph-Based-Molecular-Synthesis).
+1. Download [eSynth](https://github.com/liutairan/eSynth).
 2. `tar -zxf esynth-1.1.gz`
 3. `cp -r esynth-1.1 ~/apps/esynth`
 4. `cd ~/apps/esynth`
